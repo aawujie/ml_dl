@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Hyperopt 快速入门
-================
+Hyperopt 快速入门 (修复警告版本)
+===============================
 
 最简单的Hyperopt使用示例，适合初学者快速上手
+修复了 pkg_resources 警告问题
 """
+
+import warnings
+# 忽略 pkg_resources 警告
+warnings.filterwarnings("ignore", message="pkg_resources is deprecated")
 
 import numpy as np
 from hyperopt import fmin, tpe, hp, Trials, STATUS_OK
@@ -13,8 +18,8 @@ from sklearn.datasets import load_breast_cancer
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import cross_val_score
 
-print("🚀 Hyperopt 快速入门")
-print("=" * 40)
+print("🚀 Hyperopt 快速入门 (无警告版本)")
+print("=" * 50)
 
 # 1. 加载数据
 data = load_breast_cancer()
@@ -67,4 +72,4 @@ best_model = RandomForestClassifier(**best_params, random_state=42)
 final_score = cross_val_score(best_model, X, y, cv=3, scoring='accuracy').mean()
 print(f"最佳准确率: {final_score:.4f}")
 
-print("\n✅ 快速入门完成！")
+print("\n✅ 快速入门完成！(无警告版本)")

@@ -24,20 +24,35 @@ pip install -r requirements.txt
 
 ### 2. 运行示例
 
-#### 方式1: 运行快速入门
+#### 方式1: 运行快速入门 (推荐)
 ```bash
-python hyperopt_quickstart.py
+# 无警告版本
+uv run hyperopt_quickstart_fixed.py
+
+# 或原版本 (可能有警告)
+uv run hyperopt_quickstart.py
 ```
 
 #### 方式2: 运行完整教程
 ```bash
-python hyperopt_tutorial.py
+uv run hyperopt_tutorial.py
 ```
 
 #### 方式3: 自动运行所有示例
 ```bash
-python run_hyperopt_examples.py
+uv run run_hyperopt_examples.py
 ```
+
+## ⚠️ 常见问题解决
+
+### 问题1: ModuleNotFoundError: No module named 'sklearn'
+**解决方案**: 确保安装了 scikit-learn
+```bash
+uv pip install scikit-learn
+```
+
+### 问题2: pkg_resources 警告
+**解决方案**: 使用 `hyperopt_quickstart_fixed.py` 版本，已经修复了警告问题
 
 ## 📖 学习路径
 

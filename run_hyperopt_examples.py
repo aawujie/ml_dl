@@ -40,7 +40,8 @@ def main():
     
     # 检查文件是否存在
     scripts = [
-        ("hyperopt_quickstart.py", "快速入门示例"),
+        ("hyperopt_quickstart_fixed.py", "快速入门示例 (无警告版本)"),
+        ("hyperopt_svm_optimized.py", "优化的SVM示例"),
         ("hyperopt_tutorial.py", "完整教程示例"),
         ("ml.py", "原始示例")
     ]
