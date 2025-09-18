@@ -11,9 +11,10 @@ dependencies = [
     "matplotlib>=3.7.1",
     "TA-Lib>=0.4.25",
     "yfinance>=0.2.18",
-    "openpyxl>=3.1.0"
+    "openpyxl>=3.1.0",
+    "pandas-ta>=0.3.14b0"
 ]
-requires-python = ">=3.8"
+requires-python = ">=3.12"
 
 [tool.hatch.build.targets.wheel]
 packages = ["."]
